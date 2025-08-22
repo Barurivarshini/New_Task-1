@@ -1,0 +1,89 @@
+.chat-box{
+    width: 350px;
+    margin-left: 550px;
+    height: 600px;
+    border: 5px solid;
+    border-radius: 50px;
+    background: white;
+    overflow: hidden;
+    background-image: url("https://media.istockphoto.com/id/1403848173/vector/vector-online-chatting-pattern-online-chatting-seamless-background.jpg?s=612x612&w=0&k=20&c=W3O15mtJiNlJuIgU6S9ZlnzM_yCE27eqwTCfXGYwCSo=");
+    overflow: scroll;
+    scrollbar-width: none;
+}
+.header{
+    background-color: green;
+    color: white;
+    display: inline-block;
+    padding: 10px 15px;
+    width: 100%;
+}
+.header h2 {
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.icons{
+    display: inline-block;
+    margin-left: 150px;
+    color: aliceblue;
+}
+.img{
+    display: inline-block;
+    width: 10px;
+    background-size: cover;
+}
+.date{
+    text-align: center;
+    background: black;
+    font-size: 12px;
+    color: whitesmoke;
+    display: inline-block;
+    margin-left: 125px;
+    margin-top: 0px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    position: sticky;
+    top: 50px
+}
+.msg{
+    max-width: 50%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin: 5px 0;
+    font-size: 14px;
+}
+.right{
+    background: green;
+    color: white;
+    margin-left: auto;
+}
+.left{
+    background: black;
+    color: white;
+    margin-right: auto;
+}
+.fotter{
+    background-color: aliceblue;
+    height: 50px;
+    border-radius: 20%;
+    position: fixed;
+    bottom: 125px;
+ }
+
+input{
+    width: 235px;
+    border:0;
+    outline:0;
+    font-size:16px;
+    padding:8px 4px;
+    background:transparent;
+}
+.mic-btn{
+    bottom: 0px;
+    display: inline;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:green;
+    padding: 10px;
+} 
